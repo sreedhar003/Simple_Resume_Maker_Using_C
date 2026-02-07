@@ -14,7 +14,7 @@ This project is ideal for students and job seekers who want a quick and formatte
 - Generates a **LaTeX `.tex` file** for the resume
 - Optionally compiles the `.tex` file into a **PDF**
 - Supports multiple resume generation with different filenames
-- 
+   
 ## How It Works
 1. Run the program in a terminal.
 2. Enter the required personal and professional details as prompted.
